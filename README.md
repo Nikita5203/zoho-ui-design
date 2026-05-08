@@ -19,7 +19,11 @@ This project is a beginner frontend practice project featuring colorful animated
 
 ## 📸 Project Preview
 
-![Preview](preview.png1)(preview.png2)
+### Design 1
+![Preview 1](zoho-design-1.png)
+
+### Design 2
+![Preview 2](zoho-design-2.png)
 
 ## 🎯 Purpose of Project
 
